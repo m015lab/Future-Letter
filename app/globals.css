@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-bg-primary: #F9F8F6;
+  --color-accent: #1A1A1A;
+  --font-serif: var(--font-serif);
+  --font-sans: var(--font-sans);
+}
